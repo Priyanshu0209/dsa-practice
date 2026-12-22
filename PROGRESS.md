@@ -11,3 +11,4 @@
 | 2026-12-22 | HackerRank | Solve Me First | Easy | Warmup | Demo seen, practice pending |
 | 2026-12-22 | CodeChef | FLOW004 First and Last Digit | 420 | Basic Math | Demo seen, practice pending |
 | 2026-12-22 | Codeforces | 4A Watermelon | 800 | Math | Demo seen, practice pending |
+| 2026-12-22 | GeeksforGeeks | Reverse Array | Easy | Array, Two Pointers | Demo seen, practice pending |
