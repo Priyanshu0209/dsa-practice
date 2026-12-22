@@ -14,3 +14,4 @@
 | 2026-12-22 | GeeksforGeeks | Reverse Array | Easy | Array, Two Pointers | Demo seen, practice pending |
 | 2026-12-22 | InterviewBit | Pick from both sides! | Very Easy | Arrays, Sliding Window | Demo seen, practice pending |
 | 2026-12-22 | Code360 | Reverse The Array | Easy | Array | Demo seen, practice pending |
+| 2026-12-22 | AtCoder | Practice A Welcome to AtCoder | Practice | Input/Output | Demo seen, practice pending |
