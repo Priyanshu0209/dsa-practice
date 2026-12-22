@@ -8,3 +8,4 @@
 | 2026-12-22 | LeetCode | 13. Roman to Integer | Easy | Hash Map, String | Demo seen, practice pending |
 | 2026-12-22 | LeetCode | 20. Valid Parentheses | Easy | String, Stack | Demo seen, practice pending |
 | 2026-12-22 | LeetCode | 88. Merge Sorted Array | Easy | Array, Two Pointers | Demo seen, practice pending |
+| 2026-12-22 | HackerRank | Solve Me First | Easy | Warmup | Demo seen, practice pending |
